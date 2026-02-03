@@ -13,6 +13,25 @@ return {
     end,
   },
 
+  -- Rust related lsp support
+  { 'rust-lang/rust.vim' },
+  {
+    'mrcjkb/rustaceanvim',
+    ft = { 'rust' },
+  },
+
+  {
+    "ThePrimeagen/harpoon",
+    branch = "harpoon2",
+    dependencies = { "nvim-lua/plenary.nvim" }
+  },
+
+  {
+    "m4xshen/hardtime.nvim",
+    lazy = false,
+    dependencies = { "MunifTanjim/nui.nvim" },
+    opts = {},
+  }
   -- test new blink
   -- { import = "nvchad.blink.lazyspec" },
 
